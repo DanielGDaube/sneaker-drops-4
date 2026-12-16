@@ -4,16 +4,13 @@ import com.pluralsight.sneakerdrops.models.Sneaker;
 import com.pluralsight.sneakerdrops.repository.SneakerRepository;
 import org.springframework.stereotype.Service;
 
-import java.math.BigDecimal;
-import java.util.ArrayList;
 import java.util.List;
 
 
 
 @Service
 public class SneakerService {
-private final SneakerRepository sneakerRepository;
-
+    private final SneakerRepository sneakerRepository;
 
     public SneakerService(SneakerRepository sneakerRepository) {
         this.sneakerRepository = sneakerRepository;
