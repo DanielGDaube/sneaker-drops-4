@@ -22,4 +22,8 @@ private final SneakerRepository sneakerRepository;
     public List<Sneaker> getAll() {
         return sneakerRepository.findAll();
     }
+
+    public Sneaker getById(int id){
+        return sneakerRepository.findById(id).orElse(null);
+    }
 }
